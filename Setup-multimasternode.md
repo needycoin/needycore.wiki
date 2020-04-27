@@ -16,7 +16,6 @@ import in this folder the files needycoind and needycoin-cli and chmod +x
 
 Edit config file:
 
-enablezeromint=0
 
 rpcuser=xxxxxxxx # change it
 
