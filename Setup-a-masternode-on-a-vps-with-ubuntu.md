@@ -97,25 +97,25 @@ You can create a service for automatic startup of daemon
 -----------------------------------------
 sudo nano /etc/systemd/system/needycoin.service
 
-[Unit]
-Description=NED_MN
-After=network.target
+* [Unit]
+* Description=NED_MN
+* After=network.target
 
-[Service]
-User=needycoin
-ExecStart=/home/needycoin/bin/needycoind -daemon -datadir=/home/needycoin/.needycoin -conf=/home/needycoin/.needycoin/needycoin.conf
-ExecStop=/home/needycoin/bin/needycoin-cli -datadir=/home/needycoin/.needycoin -conf=/home/needycoin/.needycoin/needycoin.conf stop
-TimeoutSec=10min
-Type=forking
-Restart=on-failure
+* [Service]
+* User=needycoin
+* ExecStart=/home/needycoin/bin/needycoind -daemon -datadir=/home/needycoin/.needycoin -conf=/home/needycoin/.needycoin/needycoin.conf
+* ExecStop=/home/needycoin/bin/needycoin-cli -datadir=/home/needycoin/.needycoin -conf=/home/needycoin/.needycoin/needycoin.conf stop
+* TimeoutSec=10min
+* Type=forking
+* Restart=on-failure
 
-PrivateTmp=true
-ProtectSystem=full
-NoNewPrivileges=true
-PrivateDevices=true
+* PrivateTmp=true
+* ProtectSystem=full
+* NoNewPrivileges=true
+* PrivateDevices=true
 
-[Install]
-WantedBy=default.target
+* [Install]
+* WantedBy=default.target
 
 Press Ctrl + X to close the editor and Y and Enter to save the file.
 
